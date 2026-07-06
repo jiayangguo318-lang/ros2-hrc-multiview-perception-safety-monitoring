@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: arm_package
+    relative_path: urdf/6dof_general_arm_moveit.urdf
+  srdf:
+    relative_path: config/general_arm.srdf
+  package_settings:
+    author_name: Jiayang Guo
+    author_email: jiayangguo318@gmail.com
+    generated_timestamp: 1782802638
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
