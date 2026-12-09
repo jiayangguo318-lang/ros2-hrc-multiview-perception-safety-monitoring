@@ -1,0 +1,4 @@
+Trial,Log_samples,Pairs_last,Output_points_Median,Q_fixed_Median,Q_wrist_Median,W_fixed_Median,W_wrist_Median,Skew_Median_ms,Processing_Median_ms,Processing_P95_ms
+1,2,2440.0,876.0,0.5995,0.8725,0.4065,0.5935,0.0,25.035,34.2015
+2,2,2460.0,1196.0,0.6575,0.7435,0.4695,0.5305,0.0,41.235,52.8675
+3,1,2470.0,719.0,0.537,0.433,0.554,0.446,0.0,7.69,7.69

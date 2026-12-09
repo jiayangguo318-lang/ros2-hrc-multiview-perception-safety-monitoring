@@ -1,0 +1,1 @@
+[INFO] [1796642804.808737101] [stage4_abc_fusion]: Method=C | Pairs=2470 | Fixed=1730 | Wrist=906 | Output=719 | Skew=0.0 ms | Q_fixed=0.537 | Q_wrist=0.433 | W_fixed=0.554 | W_wrist=0.446 | Conf(F/W)=0.168/0.106 | Coverage(F/W)=0.0256/0.0157 | Depth(F/W)=0.880/0.753 | Processing=7.69 ms

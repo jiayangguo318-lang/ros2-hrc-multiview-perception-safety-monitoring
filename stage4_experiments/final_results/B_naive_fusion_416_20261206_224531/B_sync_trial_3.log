@@ -1,0 +1,9 @@
+[INFO] [1796568379.204943202] [stage4_b_rgb_sync_visualizer]: RGB publishes=34400 | Mode=SINGLE | Skew=382.0ms | Paired=8961 | Rejected skew=17069 | Single missing=8370 | Fixed=915 | Wrist=0 | Total=915
+[INFO] [1796568379.987468253] [stage4_b_rgb_sync_visualizer]: RGB publishes=34405 | Mode=PAIRED | Skew=0.0ms | Paired=8964 | Rejected skew=17071 | Single missing=8370 | Fixed=1498 | Wrist=25589 | Total=27087
+[INFO] [1796568381.028724718] [stage4_b_rgb_sync_visualizer]: RGB publishes=34410 | Mode=SINGLE | Skew=297.0ms | Paired=8966 | Rejected skew=17074 | Single missing=8370 | Fixed=2283 | Wrist=0 | Total=2283
+[INFO] [1796568382.490634189] [stage4_b_rgb_sync_visualizer]: RGB publishes=34415 | Mode=SINGLE | Skew=1197.0ms | Paired=8967 | Rejected skew=17078 | Single missing=8370 | Fixed=3789 | Wrist=0 | Total=3789
+[INFO] [1796568384.445122563] [stage4_b_rgb_sync_visualizer]: RGB publishes=34420 | Mode=SINGLE | Skew=-1.0ms | Paired=8967 | Rejected skew=17080 | Single missing=8373 | Fixed=2892 | Wrist=0 | Total=2892
+[INFO] [1796568386.392432006] [stage4_b_rgb_sync_visualizer]: RGB publishes=34425 | Mode=SINGLE | Skew=-1.0ms | Paired=8967 | Rejected skew=17080 | Single missing=8378 | Fixed=2572 | Wrist=0 | Total=2572
+[INFO] [1796568389.399795670] [stage4_b_rgb_sync_visualizer]: RGB publishes=34430 | Mode=SINGLE | Skew=-1.0ms | Paired=8967 | Rejected skew=17080 | Single missing=8383 | Fixed=1851 | Wrist=0 | Total=1851
+[INFO] [1796568390.171608070] [stage4_b_rgb_sync_visualizer]: RGB publishes=34435 | Mode=PAIRED | Skew=0.0ms | Paired=8970 | Rejected skew=17082 | Single missing=8383 | Fixed=1058 | Wrist=21692 | Total=22750
+[INFO] [1796568391.564153826] [stage4_b_rgb_sync_visualizer]: RGB publishes=34440 | Mode=PAIRED | Skew=112.0ms | Paired=8972 | Rejected skew=17085 | Single missing=8383 | Fixed=590 | Wrist=12357 | Total=12947

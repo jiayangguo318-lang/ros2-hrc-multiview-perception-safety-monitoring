@@ -4,7 +4,7 @@
 <joint name="world_to_base" type="fixed">
   <parent link="world" />
   <child link="base_link" />
-  <origin xyz="0 0 0.0478" rpy="0 0 0" />
+  <origin xyz="0 0 0.847925" rpy="0 0 3.14159265" />
 </joint>
   <link name="base_link">
     <inertial>
@@ -213,6 +213,13 @@
         <color rgba="0.35 0.35 0.35 1.0"/>
       </material>
     </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <geometry>
+      <mesh filename="package://arm_package/meshes/simple_gripper_tool.stl"
+            scale="0.001 0.001 0.001" />
+    </geometry>
+  </collision>
 
   </link>
 
@@ -221,4 +228,39 @@
     <child link="gripper_tool"/>
     <origin xyz="-0.15 -0.035 -0.052" rpy="-0.15 0 0"/>
   </joint>
-  </robot>
+  
+
+<link name="link5_rgbd_camera">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <mass value="0.15"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0"
+               iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="package://arm_package/meshes/link5_rgbd_camera.stl"
+              scale="1 1 1"/>
+      </geometry>
+      <material name="camera_gray">
+        <color rgba="0.3 0.35 0.4 1"/>
+      </material>
+    </visual>
+  </link>
+
+<joint name="link5_rgbd_camera_joint" type="fixed">
+    <parent link="link5"/>
+    <child link="link5_rgbd_camera"/>
+    <origin xyz="-0.005537 0.040953 -0.003112" rpy="0 0 0"/>
+  </joint>
+
+<link name="link5_rgbd_camera_optical_frame"/>
+
+<joint name="link5_rgbd_camera_optical_joint" type="fixed">
+    <parent link="link5_rgbd_camera"/>
+    <child link="link5_rgbd_camera_optical_frame"/>
+    <origin xyz="-0.02588416 0.06421412 0.00253640" rpy="-3.14159265 1.57079633 0"/>
+  </joint>
+
+</robot>

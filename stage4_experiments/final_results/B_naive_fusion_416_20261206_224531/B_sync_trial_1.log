@@ -1,0 +1,10 @@
+[INFO] [1796568338.473439590] [stage4_b_rgb_sync_visualizer]: RGB publishes=34265 | Mode=SINGLE | Skew=553.0ms | Paired=8927 | Rejected skew=17001 | Single missing=8337 | Fixed=0 | Wrist=13690 | Total=13690
+[INFO] [1796568339.561223160] [stage4_b_rgb_sync_visualizer]: RGB publishes=34270 | Mode=PAIRED | Skew=0.0ms | Paired=8929 | Rejected skew=17004 | Single missing=8337 | Fixed=563 | Wrist=11760 | Total=12323
+[INFO] [1796568341.114408131] [stage4_b_rgb_sync_visualizer]: RGB publishes=34275 | Mode=SINGLE | Skew=969.0ms | Paired=8930 | Rejected skew=17008 | Single missing=8337 | Fixed=0 | Wrist=10383 | Total=10383
+[INFO] [1796568343.031982706] [stage4_b_rgb_sync_visualizer]: RGB publishes=34280 | Mode=SINGLE | Skew=266.0ms | Paired=8930 | Rejected skew=17012 | Single missing=8338 | Fixed=425 | Wrist=0 | Total=425
+[INFO] [1796568344.117920311] [stage4_b_rgb_sync_visualizer]: RGB publishes=34285 | Mode=SINGLE | Skew=284.0ms | Paired=8932 | Rejected skew=17015 | Single missing=8338 | Fixed=794 | Wrist=0 | Total=794
+[INFO] [1796568344.990030474] [stage4_b_rgb_sync_visualizer]: RGB publishes=34290 | Mode=PAIRED | Skew=0.0ms | Paired=8935 | Rejected skew=17017 | Single missing=8338 | Fixed=1280 | Wrist=22803 | Total=24083
+[INFO] [1796568346.124126195] [stage4_b_rgb_sync_visualizer]: RGB publishes=34295 | Mode=SINGLE | Skew=444.0ms | Paired=8937 | Rejected skew=17020 | Single missing=8338 | Fixed=2259 | Wrist=0 | Total=2259
+[INFO] [1796568347.242307433] [stage4_b_rgb_sync_visualizer]: RGB publishes=34300 | Mode=SINGLE | Skew=616.0ms | Paired=8939 | Rejected skew=17023 | Single missing=8338 | Fixed=3168 | Wrist=0 | Total=3168
+[INFO] [1796568349.432675434] [stage4_b_rgb_sync_visualizer]: RGB publishes=34305 | Mode=SINGLE | Skew=-1.0ms | Paired=8939 | Rejected skew=17027 | Single missing=8339 | Fixed=2501 | Wrist=0 | Total=2501
+[INFO] [1796568351.631836552] [stage4_b_rgb_sync_visualizer]: RGB publishes=34310 | Mode=SINGLE | Skew=-1.0ms | Paired=8939 | Rejected skew=17027 | Single missing=8344 | Fixed=2622 | Wrist=0 | Total=2622

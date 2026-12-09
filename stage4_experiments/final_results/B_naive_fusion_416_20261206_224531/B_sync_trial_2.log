@@ -1,0 +1,11 @@
+[INFO] [1796568358.330382541] [stage4_b_rgb_sync_visualizer]: RGB publishes=34330 | Mode=SINGLE | Skew=912.0ms | Paired=8945 | Rejected skew=17035 | Single missing=8350 | Fixed=0 | Wrist=11159 | Total=11159
+[INFO] [1796568360.139974598] [stage4_b_rgb_sync_visualizer]: RGB publishes=34335 | Mode=SINGLE | Skew=-1.0ms | Paired=8945 | Rejected skew=17038 | Single missing=8352 | Fixed=0 | Wrist=12219 | Total=12219
+[INFO] [1796568361.185467468] [stage4_b_rgb_sync_visualizer]: RGB publishes=34340 | Mode=SINGLE | Skew=247.0ms | Paired=8947 | Rejected skew=17041 | Single missing=8352 | Fixed=660 | Wrist=0 | Total=660
+[INFO] [1796568362.096579271] [stage4_b_rgb_sync_visualizer]: RGB publishes=34345 | Mode=PAIRED | Skew=108.0ms | Paired=8950 | Rejected skew=17043 | Single missing=8352 | Fixed=1083 | Wrist=18573 | Total=19656
+[INFO] [1796568363.348775045] [stage4_b_rgb_sync_visualizer]: RGB publishes=34350 | Mode=SINGLE | Skew=538.0ms | Paired=8952 | Rejected skew=17046 | Single missing=8352 | Fixed=2452 | Wrist=0 | Total=2452
+[INFO] [1796568364.050439724] [stage4_b_rgb_sync_visualizer]: RGB publishes=34355 | Mode=PAIRED | Skew=158.0ms | Paired=8955 | Rejected skew=17048 | Single missing=8352 | Fixed=2054 | Wrist=4325 | Total=6379
+[INFO] [1796568365.998700197] [stage4_b_rgb_sync_visualizer]: RGB publishes=34360 | Mode=SINGLE | Skew=1730.0ms | Paired=8955 | Rejected skew=17053 | Single missing=8352 | Fixed=2897 | Wrist=0 | Total=2897
+[INFO] [1796568367.953628471] [stage4_b_rgb_sync_visualizer]: RGB publishes=34365 | Mode=SINGLE | Skew=-1.0ms | Paired=8955 | Rejected skew=17054 | Single missing=8356 | Fixed=3017 | Wrist=0 | Total=3017
+[INFO] [1796568369.727713172] [stage4_b_rgb_sync_visualizer]: RGB publishes=34370 | Mode=SINGLE | Skew=-1.0ms | Paired=8955 | Rejected skew=17054 | Single missing=8361 | Fixed=2189 | Wrist=0 | Total=2189
+[INFO] [1796568371.778348797] [stage4_b_rgb_sync_visualizer]: RGB publishes=34375 | Mode=SINGLE | Skew=-1.0ms | Paired=8955 | Rejected skew=17054 | Single missing=8366 | Fixed=2326 | Wrist=0 | Total=2326
+[INFO] [1796568372.979668771] [stage4_b_rgb_sync_visualizer]: RGB publishes=34380 | Mode=SINGLE | Skew=310.0ms | Paired=8957 | Rejected skew=17056 | Single missing=8367 | Fixed=0 | Wrist=18276 | Total=18276

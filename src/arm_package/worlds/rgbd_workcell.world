@@ -1,0 +1,74 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+
+    <!-- RGB-D Camera -->
+    <model name="rgbd_camera_model">
+      <static>true</static>
+
+      <!-- Overhead camera, facing downward -->
+      <pose>0 0 1.5 0 1.5708 0</pose>
+
+      <link name="camera_link">
+
+        <sensor type="depth" name="camera1">
+          <always_on>true</always_on>
+          <update_rate>30</update_rate>
+          <visualize>false</visualize>
+
+          <camera>
+            <horizontal_fov>1.047</horizontal_fov>
+
+            <image>
+              <width>640</width>
+              <height>480</height>
+              <format>B8G8R8</format>
+            </image>
+
+            <depth_camera/>
+
+            <clip>
+              <near>0.1</near>
+              <far>3.0</far>
+            </clip>
+
+            <noise>
+              <type>gaussian</type>
+              <mean>0.0</mean>
+              <stddev>0.0</stddev>
+            </noise>
+          </camera>
+
+          <plugin name="camera_controller"
+                  filename="libgazebo_ros_camera.so">
+
+            <ros>
+              <namespace>demo_cam</namespace>
+
+              <remapping>mycamera/image_raw:=mycamera/image_demo</remapping>
+              <remapping>mycamera/depth/image_raw:=mycamera/depth_demo</remapping>
+              <remapping>mycamera/camera_info:=mycamera/raw_cam_info_demo</remapping>
+              <remapping>mycamera/depth/camera_info:=mycamera/depth_cam_info_demo</remapping>
+              <remapping>mycamera/points:=mycamera/points_demo</remapping>
+            </ros>
+
+            <camera_name>mycamera</camera_name>
+            <frame_name>camera_optical_frame</frame_name>                    
+            <min_depth>0.1</min_depth>
+            <max_depth>3.0</max_depth>
+
+          </plugin>
+        </sensor>
+      </link>
+    </model>
+
+  </world>
+</sdf>

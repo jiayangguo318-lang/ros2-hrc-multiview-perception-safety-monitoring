@@ -1,0 +1,10 @@
+[INFO] [1796570081.558959783] [stage4_b_rgb_sync_visualizer]: RGB publishes=39970 | Mode=SINGLE | Skew=1501.0ms | Paired=10413 | Rejected skew=19733 | Single missing=9824 | Fixed=2460 | Wrist=0 | Total=2460
+[INFO] [1796570083.744685749] [stage4_b_rgb_sync_visualizer]: RGB publishes=39975 | Mode=SINGLE | Skew=-1.0ms | Paired=10413 | Rejected skew=19734 | Single missing=9828 | Fixed=2708 | Wrist=0 | Total=2708
+[INFO] [1796570085.725718960] [stage4_b_rgb_sync_visualizer]: RGB publishes=39980 | Mode=SINGLE | Skew=-1.0ms | Paired=10413 | Rejected skew=19734 | Single missing=9833 | Fixed=2236 | Wrist=0 | Total=2236
+[INFO] [1796570088.061763540] [stage4_b_rgb_sync_visualizer]: RGB publishes=39985 | Mode=SINGLE | Skew=309.0ms | Paired=10414 | Rejected skew=19735 | Single missing=9836 | Fixed=1869 | Wrist=0 | Total=1869
+[INFO] [1796570089.403667253] [stage4_b_rgb_sync_visualizer]: RGB publishes=39990 | Mode=SINGLE | Skew=342.0ms | Paired=10416 | Rejected skew=19738 | Single missing=9836 | Fixed=0 | Wrist=17020 | Total=17020
+[INFO] [1796570090.957145218] [stage4_b_rgb_sync_visualizer]: RGB publishes=39995 | Mode=SINGLE | Skew=594.0ms | Paired=10418 | Rejected skew=19741 | Single missing=9836 | Fixed=0 | Wrist=11655 | Total=11655
+[INFO] [1796570092.908530619] [stage4_b_rgb_sync_visualizer]: RGB publishes=40000 | Mode=SINGLE | Skew=-1.0ms | Paired=10418 | Rejected skew=19745 | Single missing=9837 | Fixed=0 | Wrist=7554 | Total=7554
+[INFO] [1796570093.953006000] [stage4_b_rgb_sync_visualizer]: RGB publishes=40005 | Mode=PAIRED | Skew=0.0ms | Paired=10420 | Rejected skew=19747 | Single missing=9838 | Fixed=580 | Wrist=13780 | Total=14360
+[INFO] [1796570095.083835945] [stage4_b_rgb_sync_visualizer]: RGB publishes=40010 | Mode=SINGLE | Skew=295.0ms | Paired=10422 | Rejected skew=19750 | Single missing=9838 | Fixed=858 | Wrist=0 | Total=858
+[INFO] [1796570095.832342639] [stage4_b_rgb_sync_visualizer]: RGB publishes=40015 | Mode=PAIRED | Skew=165.0ms | Paired=10425 | Rejected skew=19752 | Single missing=9838 | Fixed=1913 | Wrist=22005 | Total=23918

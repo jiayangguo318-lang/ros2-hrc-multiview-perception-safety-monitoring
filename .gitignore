@@ -1,21 +1,63 @@
-build/
-install/
-log/
+# ROS 2 build artifacts
+/build/
+/install/
+/log/
+**/__pycache__/
+*.py[cod]
 
-*.pyc
-__pycache__/
-.DS_Store
+# Python environments and caches
+.venv*/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# YOLO generated prediction outputs
+/runs/
+
+# Large ROS bag recordings
+*.db3
+*.mcap
+*.bag
+
+# Temporary archives
 *.tar.gz
 *.zip
-*.mp4
 
-*.bak
-*.bak_*
+# OS files
+.DS_Store
+
+# Historical backup files
+*.bak*
+*.backup*
 *.before_*
-*success*
-*SLDASM*
-*test*
+*.restore_backup
+*.scale_backup
+*.SUCCESS_*
+*.checkpoint_*
 
+# Historical backup directories
+/.stage4_backups/
+/backups/
+/stage4_checkpoint_*/
+/stage4_experiments/C_runtime_checkpoint_*/
+
+# Known obsolete or empty artifacts
 src/arm_moveit_config_success_with_gripper/
 src/arm_package/scripts_backup_final/
+src/arm_package/urdf/test.urdf
+src/arm_package/urdf/6dof_general_arm_moveit.urdf.success_with_gripper
+src/arm_package/urdf/camera_before_yaw180_test.urdf
+src/arm_package/worlds/*_before_*.world
+
+# Additional historical snapshots and generated exports
+src/arm_package/scripts/*backup*
+src/arm_package/scripts/*.good_*
+src/arm_package/scripts/*.phase*_final*
+src/arm_package/export.log
+src/arm_package/config/*SLDASM*
+src/arm_package/urdf/*SLDASM.*
+src/arm_package/meshes/*_old.*
+src/arm_package/scripts/*before*
+src/arm_package/urdf/*before*

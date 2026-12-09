@@ -1,0 +1,2 @@
+Trial,Pairs,Fixed_points,Wrist_points,Output_points,Skew_ms,Q_fixed,Q_wrist,W_fixed,W_wrist,Confidence_fixed,Confidence_wrist,Coverage_fixed,Coverage_wrist,Depth_fixed,Depth_wrist,Processing_ms
+3,2470.0,1730.0,906.0,719.0,0.0,0.537,0.433,0.554,0.446,0.168,0.106,0.0256,0.0157,0.88,0.753,7.69

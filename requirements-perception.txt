@@ -1,0 +1,7 @@
+# Python perception dependencies
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==1.26.4
+opencv-python==4.11.0.86
+torch==2.10.0+cpu
+ultralytics==8.4.220
+trimesh==5.2.2

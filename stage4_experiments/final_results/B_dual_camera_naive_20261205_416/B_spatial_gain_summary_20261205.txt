@@ -1,0 +1,32 @@
+Method B Spatial Gain Validation
+Date: 2026-12-05
+
+Conclusion:
+Method B (fixed + wrist naive fusion) demonstrates clear spatial coverage improvement over Method A (fixed only).
+
+Synchronized valid pairs: 8
+Timestamp skew: max 0.00 ms
+
+Multi-scale voxel spatial gain results:
+- 3 cm voxel:
+  Median gain = 29.19%
+  Median wrist contribution = 22.58%
+  Range = 10.66% - 75.59%
+
+- 5 cm voxel:
+  Median gain = 25.60%
+  Median wrist contribution = 20.38%
+  Range = 10.82% - 64.40%
+
+- 10 cm voxel:
+  Median gain = 20.65%
+  Median wrist contribution = 17.09%
+  Range = 12.28% - 56.25%
+
+Interpretation:
+1. Method B provides more human-body spatial information than Method A.
+2. The gain remains positive across 3 cm, 5 cm, and 10 cm voxel scales, indicating that the improvement is robust and not merely due to fine-scale noise.
+3. Current limitation: output continuity remains weaker than desired because wrist visibility is intermittent and system load is still nontrivial.
+
+Stage 4 status note:
+Method B core scientific value has been validated.

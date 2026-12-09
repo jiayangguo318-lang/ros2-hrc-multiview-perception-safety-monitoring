@@ -1,0 +1,100 @@
+[INFO] [1796111340.710769624] [rgbd_human_3d_node]: World XYZ: [0.735, -0.068, 1.086] m
+[INFO] [1796111340.711402242] [rgbd_human_3d_node]: Frame: 1948 | Valid pixels: 12220 | Camera XYZ: [0.549, -0.551, 2.507] m
+[INFO] [1796111341.636316776] [rgbd_human_3d_node]: World XYZ: [1.039, -0.800, 1.075] m
+[INFO] [1796111341.645891122] [rgbd_human_3d_node]: Frame: 1949 | Valid pixels: 11868 | Camera XYZ: [1.293, -0.351, 2.323] m
+[INFO] [1796111342.116112809] [rgbd_human_3d_node]: World XYZ: [0.955, -0.932, 1.127] m
+[INFO] [1796111342.122991678] [rgbd_human_3d_node]: Frame: 1950 | Valid pixels: 18040 | Camera XYZ: [1.333, -0.281, 2.178] m
+[INFO] [1796111342.586092149] [rgbd_human_3d_node]: World XYZ: [1.027, -1.021, 1.089] m
+[INFO] [1796111342.586767307] [rgbd_human_3d_node]: Frame: 1951 | Valid pixels: 12562 | Camera XYZ: [1.447, -0.248, 2.200] m
+[INFO] [1796111345.811430290] [rgbd_human_3d_node]: World XYZ: [0.960, -0.885, 1.179] m
+[INFO] [1796111345.811913577] [rgbd_human_3d_node]: Frame: 1952 | Valid pixels: 9456 | Camera XYZ: [1.301, -0.342, 2.167] m
+[INFO] [1796111346.922693270] [rgbd_human_3d_node]: World XYZ: [0.961, -0.767, 1.126] m
+[INFO] [1796111346.928607043] [rgbd_human_3d_node]: Frame: 1953 | Valid pixels: 9092 | Camera XYZ: [1.215, -0.362, 2.262] m
+[INFO] [1796111349.150563181] [rgbd_human_3d_node]: World XYZ: [0.496, -0.104, 1.191] m
+[INFO] [1796111349.158266604] [rgbd_human_3d_node]: Frame: 1954 | Valid pixels: 10380 | Camera XYZ: [0.413, -0.484, 2.292] m
+[INFO] [1796111349.479254693] [rgbd_human_3d_node]: World XYZ: [0.525, -0.088, 1.203] m
+[INFO] [1796111349.480914008] [rgbd_human_3d_node]: Frame: 1955 | Valid pixels: 9608 | Camera XYZ: [0.420, -0.515, 2.306] m
+[INFO] [1796111353.534224318] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111354.207087664] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111354.848846124] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111355.562368772] [rgbd_human_3d_node]: World XYZ: [0.087, -0.056, 1.355] m
+[INFO] [1796111355.569629213] [rgbd_human_3d_node]: Frame: 1956 | Valid pixels: 6970 | Camera XYZ: [0.100, -0.410, 1.986] m
+[INFO] [1796111358.592526606] [rgbd_human_3d_node]: World XYZ: [0.156, -0.015, 1.279] m
+[INFO] [1796111358.593077069] [rgbd_human_3d_node]: Frame: 1957 | Valid pixels: 7198 | Camera XYZ: [0.117, -0.412, 2.096] m
+[INFO] [1796111359.249745313] [rgbd_human_3d_node]: World XYZ: [0.178, 0.002, 1.248] m
+[INFO] [1796111359.250226586] [rgbd_human_3d_node]: Frame: 1958 | Valid pixels: 7564 | Camera XYZ: [0.119, -0.410, 2.137] m
+[INFO] [1796111362.676173620] [rgbd_human_3d_node]: World XYZ: [0.925, -0.750, 1.139] m
+[INFO] [1796111362.682503695] [rgbd_human_3d_node]: Frame: 1959 | Valid pixels: 15992 | Camera XYZ: [1.178, -0.361, 2.242] m
+[INFO] [1796111372.839512516] [rgbd_human_3d_node]: World XYZ: [0.393, -0.075, 1.220] m
+[INFO] [1796111372.846871695] [rgbd_human_3d_node]: Frame: 1960 | Valid pixels: 10020 | Camera XYZ: [0.321, -0.465, 2.232] m
+[INFO] [1796111376.508375281] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111377.081947412] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111377.769896795] [rgbd_human_3d_node]: World XYZ: [0.113, -0.033, 1.319] m
+[INFO] [1796111377.773410582] [rgbd_human_3d_node]: Frame: 1961 | Valid pixels: 7194 | Camera XYZ: [0.101, -0.410, 2.036] m
+[INFO] [1796111380.929993999] [rgbd_human_3d_node]: World XYZ: [0.326, 0.006, 1.248] m
+[INFO] [1796111380.931226914] [rgbd_human_3d_node]: Frame: 1962 | Valid pixels: 8340 | Camera XYZ: [0.216, -0.489, 2.216] m
+[INFO] [1796111388.018419287] [rgbd_human_3d_node]: World XYZ: [1.041, -1.106, 1.023] m
+[INFO] [1796111388.019089285] [rgbd_human_3d_node]: Frame: 1963 | Valid pixels: 12235 | Camera XYZ: [1.519, -0.168, 2.214] m
+[INFO] [1796111389.536280489] [rgbd_human_3d_node]: World XYZ: [1.037, -1.111, 1.023] m
+[INFO] [1796111389.537063659] [rgbd_human_3d_node]: Frame: 1964 | Valid pixels: 12510 | Camera XYZ: [1.520, -0.163, 2.209] m
+[INFO] [1796111393.675284207] [rgbd_human_3d_node]: World XYZ: [0.467, -0.153, 1.152] m
+[INFO] [1796111393.676044004] [rgbd_human_3d_node]: Frame: 1965 | Valid pixels: 12072 | Camera XYZ: [0.429, -0.418, 2.281] m
+[INFO] [1796111394.956104245] [rgbd_human_3d_node]: World XYZ: [0.477, -0.090, 1.168] m
+[INFO] [1796111394.964533898] [rgbd_human_3d_node]: Frame: 1966 | Valid pixels: 11290 | Camera XYZ: [0.390, -0.465, 2.305] m
+[INFO] [1796111396.131088421] [rgbd_human_3d_node]: World XYZ: [0.223, 0.001, 1.230] m
+[INFO] [1796111396.135019472] [rgbd_human_3d_node]: Frame: 1967 | Valid pixels: 7808 | Camera XYZ: [0.151, -0.421, 2.173] m
+[INFO] [1796111396.649191469] [rgbd_human_3d_node]: World XYZ: [0.166, -0.019, 1.284] m
+[INFO] [1796111396.649889240] [rgbd_human_3d_node]: Frame: 1968 | Valid pixels: 7254 | Camera XYZ: [0.126, -0.419, 2.095] m
+[INFO] [1796111397.433757339] [rgbd_human_3d_node]: World XYZ: [0.148, -0.022, 1.283] m
+[INFO] [1796111397.437908386] [rgbd_human_3d_node]: Frame: 1969 | Valid pixels: 7148 | Camera XYZ: [0.116, -0.408, 2.085] m
+[INFO] [1796111401.822559202] [rgbd_human_3d_node]: World XYZ: [0.319, 0.023, 1.246] m
+[INFO] [1796111401.823166503] [rgbd_human_3d_node]: Frame: 1970 | Valid pixels: 8786 | Camera XYZ: [0.200, -0.493, 2.222] m
+[INFO] [1796111404.389513701] [rgbd_human_3d_node]: World XYZ: [0.764, -0.296, 1.105] m
+[INFO] [1796111404.396142188] [rgbd_human_3d_node]: Frame: 1971 | Valid pixels: 14576 | Camera XYZ: [0.736, -0.471, 2.400] m
+[INFO] [1796111405.100173748] [rgbd_human_3d_node]: World XYZ: [0.518, -0.295, 1.109] m
+[INFO] [1796111405.100817036] [rgbd_human_3d_node]: Frame: 1972 | Valid pixels: 15740 | Camera XYZ: [0.568, -0.346, 2.269] m
+[INFO] [1796111406.078749432] [rgbd_human_3d_node]: World XYZ: [0.848, -0.642, 1.125] m
+[INFO] [1796111406.079676072] [rgbd_human_3d_node]: Frame: 1973 | Valid pixels: 15710 | Camera XYZ: [1.047, -0.363, 2.263] m
+[INFO] [1796111409.359692582] [rgbd_human_3d_node]: World XYZ: [1.050, -0.972, 1.118] m
+[INFO] [1796111409.360408556] [rgbd_human_3d_node]: Frame: 1974 | Valid pixels: 11140 | Camera XYZ: [1.427, -0.305, 2.215] m
+[INFO] [1796111410.075335333] [rgbd_human_3d_node]: World XYZ: [1.061, -1.053, 1.066] m
+[INFO] [1796111410.076128893] [rgbd_human_3d_node]: Frame: 1975 | Valid pixels: 12062 | Camera XYZ: [1.493, -0.234, 2.218] m
+[INFO] [1796111416.399423655] [rgbd_human_3d_node]: World XYZ: [0.511, -0.272, 1.170] m
+[INFO] [1796111416.409663014] [rgbd_human_3d_node]: Frame: 1976 | Valid pixels: 12910 | Camera XYZ: [0.547, -0.397, 2.234] m
+[INFO] [1796111420.048409040] [rgbd_human_3d_node]: World XYZ: [0.987, 0.718, 1.347] m
+[INFO] [1796111420.054111448] [rgbd_human_3d_node]: Frame: 1977 | Valid pixels: 2698 | Camera XYZ: [0.142, -1.245, 2.831] m
+[INFO] [1796111421.644115854] [rgbd_human_3d_node]: World XYZ: [0.142, -0.030, 1.315] m
+[INFO] [1796111421.644892833] [rgbd_human_3d_node]: Frame: 1978 | Valid pixels: 7046 | Camera XYZ: [0.118, -0.423, 2.056] m
+[INFO] [1796111422.672532748] [rgbd_human_3d_node]: World XYZ: [0.230, 0.038, 1.213] m
+[INFO] [1796111422.673406378] [rgbd_human_3d_node]: Frame: 1979 | Valid pixels: 8108 | Camera XYZ: [0.128, -0.430, 2.206] m
+[INFO] [1796111423.428803414] [rgbd_human_3d_node]: World XYZ: [0.216, 0.001, 1.252] m
+[INFO] [1796111423.438675449] [rgbd_human_3d_node]: Frame: 1980 | Valid pixels: 8818 | Camera XYZ: [0.146, -0.433, 2.153] m
+[INFO] [1796111424.990376540] [rgbd_human_3d_node]: World XYZ: [0.318, 0.022, 1.237] m
+[INFO] [1796111424.992531726] [rgbd_human_3d_node]: Frame: 1981 | Valid pixels: 8768 | Camera XYZ: [0.200, -0.484, 2.227] m
+[INFO] [1796111427.122699919] [rgbd_human_3d_node]: World XYZ: [0.489, 0.002, 1.274] m
+[INFO] [1796111427.130526814] [rgbd_human_3d_node]: Frame: 1982 | Valid pixels: 10094 | Camera XYZ: [0.330, -0.591, 2.281] m
+[INFO] [1796111431.301467462] [rgbd_human_3d_node]: World XYZ: [1.050, -1.123, 1.049] m
+[INFO] [1796111431.314719129] [rgbd_human_3d_node]: Frame: 1983 | Valid pixels: 11252 | Camera XYZ: [1.538, -0.183, 2.191] m
+[INFO] [1796111435.601684662] [rgbd_human_3d_node]: World XYZ: [0.363, -0.006, 1.233] m
+[INFO] [1796111435.609901227] [rgbd_human_3d_node]: Frame: 1984 | Valid pixels: 9266 | Camera XYZ: [0.250, -0.492, 2.240] m
+[INFO] [1796111437.687996398] [rgbd_human_3d_node]: World XYZ: [0.307, 0.028, 1.231] m
+[INFO] [1796111437.691172711] [rgbd_human_3d_node]: Frame: 1985 | Valid pixels: 8080 | Camera XYZ: [0.187, -0.477, 2.229] m
+[INFO] [1796111438.359463965] [rgbd_human_3d_node]: World XYZ: [0.255, 0.014, 1.241] m
+[INFO] [1796111438.360236425] [rgbd_human_3d_node]: Frame: 1986 | Valid pixels: 8454 | Camera XYZ: [0.163, -0.451, 2.188] m
+[INFO] [1796111439.004465969] [rgbd_human_3d_node]: World XYZ: [0.221, -0.002, 1.254] m
+[INFO] [1796111439.011242302] [rgbd_human_3d_node]: Frame: 1987 | Valid pixels: 7714 | Camera XYZ: [0.151, -0.435, 2.154] m
+[INFO] [1796111442.228283429] [rgbd_human_3d_node]: Insufficient valid person pixels: 0
+[INFO] [1796111444.377981458] [rgbd_human_3d_node]: World XYZ: [0.329, 0.020, 1.245] m
+[INFO] [1796111444.380078305] [rgbd_human_3d_node]: Frame: 1988 | Valid pixels: 8608 | Camera XYZ: [0.208, -0.495, 2.226] m
+[INFO] [1796111445.901457375] [rgbd_human_3d_node]: World XYZ: [0.815, -0.132, 1.082] m
+[INFO] [1796111445.907073930] [rgbd_human_3d_node]: Frame: 1989 | Valid pixels: 13066 | Camera XYZ: [0.649, -0.560, 2.521] m
+[INFO] [1796111447.318346938] [rgbd_human_3d_node]: World XYZ: [0.795, -0.441, 1.128] m
+[INFO] [1796111447.322261818] [rgbd_human_3d_node]: Frame: 1990 | Valid pixels: 15414 | Camera XYZ: [0.863, -0.434, 2.330] m
+[INFO] [1796111449.949518043] [rgbd_human_3d_node]: World XYZ: [1.021, -1.014, 1.110] m
+[INFO] [1796111449.955354951] [rgbd_human_3d_node]: Frame: 1991 | Valid pixels: 11714 | Camera XYZ: [1.437, -0.263, 2.185] m
+[INFO] [1796111451.211701589] [rgbd_human_3d_node]: World XYZ: [1.016, -1.116, 1.116] m
+[INFO] [1796111451.212597140] [rgbd_human_3d_node]: Frame: 1992 | Valid pixels: 10578 | Camera XYZ: [1.509, -0.216, 2.130] m
+[INFO] [1796111454.428816709] [rgbd_human_3d_node]: World XYZ: [1.011, -1.121, 1.116] m
+[INFO] [1796111454.433645164] [rgbd_human_3d_node]: Frame: 1993 | Valid pixels: 10696 | Camera XYZ: [1.509, -0.211, 2.124] m
+[INFO] [1796111456.437216172] [rgbd_human_3d_node]: World XYZ: [1.052, -1.053, 1.084] m
+[INFO] [1796111456.441926866] [rgbd_human_3d_node]: Frame: 1994 | Valid pixels: 14134 | Camera XYZ: [1.487, -0.242, 2.201] m

@@ -1,0 +1,5 @@
+CAMERA_RGB: /fixed_cam/camera/image_raw
+YOLO_RGB: /yolo/person_rgb
+PERSON_MASK: /yolo/person_mask
+DETECTION: /yolo/person_detections
+WORLD_CLOUD: /human/visible_body_cloud_world
