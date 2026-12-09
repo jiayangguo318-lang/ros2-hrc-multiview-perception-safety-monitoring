@@ -1,0 +1,26 @@
+[INFO] [1796459516.155682487] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796459516.173205901] [rosbag2_storage]: Opened database '/home/ubuntu2204/Desktop/arm_ws/stage4_experiments/scenario_pilot/method_A_fixed/pilot_30s_20261205_163154/rosbag/rosbag_0.db3' for READ_WRITE.
+[INFO] [1796459516.187051604] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796459516.187208889] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1796459516.211982089] [rosbag2_recorder]: Subscribed to topic '/human/visible_body_median_world'
+[INFO] [1796459516.233873959] [rosbag2_recorder]: Subscribed to topic '/human/visible_body_cloud_world'
+[INFO] [1796459516.237923162] [rosbag2_recorder]: Subscribed to topic '/human/visible_body_cloud_camera'
+[INFO] [1796459516.255514701] [rosbag2_recorder]: Subscribed to topic '/human/fixed/quality'
+[INFO] [1796459516.255907002] [rosbag2_recorder]: Recording...
+[INFO] [1796459516.291219396] [rosbag2_recorder]: Subscribed to topic '/gazebo/link_states'
+[INFO] [1796459516.302070889] [rosbag2_recorder]: Subscribed to topic '/fixed_cam/camera/depth/camera_info'
+[INFO] [1796459516.306213529] [rosbag2_recorder]: Subscribed to topic '/fixed_cam/camera/points'
+[INFO] [1796459516.310924725] [rosbag2_recorder]: Subscribed to topic '/fixed_cam/camera/depth/image_raw'
+[INFO] [1796459516.319983455] [rosbag2_recorder]: Subscribed to topic '/fixed_cam/camera/camera_info'
+[INFO] [1796459516.335048912] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1796459516.350909189] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1796459516.356530773] [rosbag2_recorder]: Subscribed to topic '/gazebo/model_states'
+[INFO] [1796459516.364067910] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1796459516.370606173] [rosbag2_recorder]: Subscribed to topic '/yolo/person_rgb'
+[INFO] [1796459516.381356241] [rosbag2_recorder]: Subscribed to topic '/yolo/person_detections'
+[INFO] [1796459516.387707007] [rosbag2_recorder]: Subscribed to topic '/fixed_cam/camera/image_raw'
+[INFO] [1796459516.394909586] [rosbag2_recorder]: Subscribed to topic '/yolo/person_mask'
+[INFO] [1796459516.395065439] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796459549.089787089] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796459549.095604468] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1796459549.095737588] [rosbag2_recorder]: Recording stopped

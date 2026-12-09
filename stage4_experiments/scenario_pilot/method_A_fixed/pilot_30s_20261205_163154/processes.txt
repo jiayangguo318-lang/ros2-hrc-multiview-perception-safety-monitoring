@@ -1,0 +1,449 @@
+    PID %CPU %MEM STAT COMMAND         COMMAND
+      1  0.0  0.1 Ss   systemd         /sbin/init splash
+      2  0.0  0.0 S    kthreadd        [kthreadd]
+      3  0.0  0.0 S    pool_workqueue_ [pool_workqueue_release]
+      4  0.0  0.0 I<   kworker/R-rcu_g [kworker/R-rcu_g]
+      5  0.0  0.0 I<   kworker/R-rcu_p [kworker/R-rcu_p]
+      6  0.0  0.0 I<   kworker/R-slub_ [kworker/R-slub_]
+      7  0.0  0.0 I<   kworker/R-netns [kworker/R-netns]
+     12  0.0  0.0 I<   kworker/R-mm_pe [kworker/R-mm_pe]
+     13  0.0  0.0 I    rcu_tasks_kthre [rcu_tasks_kthread]
+     14  0.0  0.0 I    rcu_tasks_rude_ [rcu_tasks_rude_kthread]
+     15  0.0  0.0 I    rcu_tasks_trace [rcu_tasks_trace_kthread]
+     16  0.0  0.0 S    ksoftirqd/0     [ksoftirqd/0]
+     17  0.1  0.0 I    rcu_preempt     [rcu_preempt]
+     18  0.0  0.0 S    migration/0     [migration/0]
+     19  0.0  0.0 S    idle_inject/0   [idle_inject/0]
+     20  0.0  0.0 S    cpuhp/0         [cpuhp/0]
+     21  0.0  0.0 S    cpuhp/1         [cpuhp/1]
+     22  0.0  0.0 S    idle_inject/1   [idle_inject/1]
+     23  0.0  0.0 S    migration/1     [migration/1]
+     24  0.0  0.0 S    ksoftirqd/1     [ksoftirqd/1]
+     27  0.0  0.0 S    cpuhp/2         [cpuhp/2]
+     28  0.0  0.0 S    idle_inject/2   [idle_inject/2]
+     29  0.0  0.0 S    migration/2     [migration/2]
+     30  0.0  0.0 S    ksoftirqd/2     [ksoftirqd/2]
+     32  0.0  0.0 I<   kworker/2:0H-ev [kworker/2:0H-events_highpri]
+     33  0.0  0.0 S    cpuhp/3         [cpuhp/3]
+     34  0.0  0.0 S    idle_inject/3   [idle_inject/3]
+     35  0.0  0.0 S    migration/3     [migration/3]
+     36  0.0  0.0 S    ksoftirqd/3     [ksoftirqd/3]
+     38  0.0  0.0 I<   kworker/3:0H-ev [kworker/3:0H-events_highpri]
+     39  0.0  0.0 S    cpuhp/4         [cpuhp/4]
+     40  0.0  0.0 S    idle_inject/4   [idle_inject/4]
+     41  0.0  0.0 S    migration/4     [migration/4]
+     42  0.0  0.0 S    ksoftirqd/4     [ksoftirqd/4]
+     45  0.0  0.0 S    cpuhp/5         [cpuhp/5]
+     46  0.0  0.0 S    idle_inject/5   [idle_inject/5]
+     47  0.0  0.0 S    migration/5     [migration/5]
+     48  0.0  0.0 S    ksoftirqd/5     [ksoftirqd/5]
+     57  0.0  0.0 S    kdevtmpfs       [kdevtmpfs]
+     58  0.0  0.0 I<   kworker/R-inet_ [kworker/R-inet_]
+     59  0.0  0.0 S    kauditd         [kauditd]
+     61  0.0  0.0 S    khungtaskd      [khungtaskd]
+     63  0.0  0.0 S    oom_reaper      [oom_reaper]
+     65  0.0  0.0 I<   kworker/R-write [kworker/R-write]
+     66  0.0  0.0 S    kcompactd0      [kcompactd0]
+     67  0.0  0.0 SN   ksmd            [ksmd]
+     68  0.0  0.0 SN   khugepaged      [khugepaged]
+     69  0.0  0.0 I<   kworker/R-kinte [kworker/R-kinte]
+     70  0.0  0.0 I<   kworker/R-kbloc [kworker/R-kbloc]
+     71  0.0  0.0 I<   kworker/R-blkcg [kworker/R-blkcg]
+     72  0.0  0.0 S    irq/9-acpi      [irq/9-acpi]
+     73  0.0  0.0 I<   kworker/R-tpm_d [kworker/R-tpm_d]
+     74  0.0  0.0 I<   kworker/R-ata_s [kworker/R-ata_s]
+     75  0.0  0.0 I<   kworker/R-md    [kworker/R-md]
+     76  0.0  0.0 I<   kworker/R-md_bi [kworker/R-md_bi]
+     77  0.0  0.0 I<   kworker/R-edac- [kworker/R-edac-]
+     78  0.0  0.0 I<   kworker/R-devfr [kworker/R-devfr]
+     79  0.0  0.0 S    watchdogd       [watchdogd]
+     80  0.0  0.0 I<   kworker/R-quota [kworker/R-quota]
+     84  0.0  0.0 S    kswapd0         [kswapd0]
+     85  0.0  0.0 S    ecryptfs-kthrea [ecryptfs-kthread]
+     86  0.0  0.0 I<   kworker/R-kthro [kworker/R-kthro]
+     87  0.0  0.0 S    irq/24-pciehp   [irq/24-pciehp]
+     88  0.0  0.0 S    irq/25-pciehp   [irq/25-pciehp]
+     89  0.0  0.0 S    irq/26-pciehp   [irq/26-pciehp]
+     90  0.0  0.0 S    irq/27-pciehp   [irq/27-pciehp]
+     91  0.0  0.0 S    irq/28-pciehp   [irq/28-pciehp]
+     92  0.0  0.0 S    irq/29-pciehp   [irq/29-pciehp]
+     93  0.0  0.0 S    irq/30-pciehp   [irq/30-pciehp]
+     94  0.0  0.0 S    irq/31-pciehp   [irq/31-pciehp]
+     95  0.0  0.0 S    irq/32-pciehp   [irq/32-pciehp]
+     96  0.0  0.0 S    irq/33-pciehp   [irq/33-pciehp]
+     97  0.0  0.0 S    irq/34-pciehp   [irq/34-pciehp]
+     98  0.0  0.0 S    irq/35-pciehp   [irq/35-pciehp]
+     99  0.0  0.0 S    irq/36-pciehp   [irq/36-pciehp]
+    100  0.0  0.0 S    irq/37-pciehp   [irq/37-pciehp]
+    101  0.0  0.0 S    irq/38-pciehp   [irq/38-pciehp]
+    102  0.0  0.0 S    irq/39-pciehp   [irq/39-pciehp]
+    103  0.0  0.0 S    irq/40-pciehp   [irq/40-pciehp]
+    104  0.0  0.0 S    irq/41-pciehp   [irq/41-pciehp]
+    105  0.0  0.0 S    irq/42-pciehp   [irq/42-pciehp]
+    106  0.0  0.0 S    irq/43-pciehp   [irq/43-pciehp]
+    107  0.0  0.0 S    irq/44-pciehp   [irq/44-pciehp]
+    108  0.0  0.0 S    irq/45-pciehp   [irq/45-pciehp]
+    109  0.0  0.0 S    irq/46-pciehp   [irq/46-pciehp]
+    110  0.0  0.0 S    irq/47-pciehp   [irq/47-pciehp]
+    111  0.0  0.0 S    irq/48-pciehp   [irq/48-pciehp]
+    112  0.0  0.0 S    irq/49-pciehp   [irq/49-pciehp]
+    113  0.0  0.0 S    irq/50-pciehp   [irq/50-pciehp]
+    114  0.0  0.0 S    irq/51-pciehp   [irq/51-pciehp]
+    115  0.0  0.0 S    irq/52-pciehp   [irq/52-pciehp]
+    116  0.0  0.0 S    irq/53-pciehp   [irq/53-pciehp]
+    117  0.0  0.0 S    irq/54-pciehp   [irq/54-pciehp]
+    118  0.0  0.0 S    irq/55-pciehp   [irq/55-pciehp]
+    120  0.0  0.0 I<   kworker/R-acpi_ [kworker/R-acpi_]
+    123  0.0  0.0 S    scsi_eh_0       [scsi_eh_0]
+    124  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    125  0.0  0.0 S    scsi_eh_1       [scsi_eh_1]
+    126  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    131  0.0  0.0 I<   kworker/R-mld   [kworker/R-mld]
+    133  0.0  0.0 I<   kworker/R-ipv6_ [kworker/R-ipv6_]
+    144  0.0  0.0 I<   kworker/R-kstrp [kworker/R-kstrp]
+    146  0.0  0.0 I<   kworker/u263:0  [kworker/u263:0]
+    165  0.0  0.0 I<   kworker/R-charg [kworker/R-charg]
+    206  0.0  0.0 I<   kworker/5:1H    [kworker/5:1H]
+    222  0.0  0.0 I<   kworker/R-mpt_p [kworker/R-mpt_p]
+    223  0.0  0.0 I<   kworker/R-mpt/0 [kworker/R-mpt/0]
+    232  0.0  0.0 S    scsi_eh_2       [scsi_eh_2]
+    234  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    235  0.0  0.0 S    scsi_eh_3       [scsi_eh_3]
+    236  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    237  0.0  0.0 S    scsi_eh_4       [scsi_eh_4]
+    238  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    239  0.0  0.0 S    scsi_eh_5       [scsi_eh_5]
+    240  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    241  0.0  0.0 S    scsi_eh_6       [scsi_eh_6]
+    242  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    243  0.0  0.0 S    scsi_eh_7       [scsi_eh_7]
+    244  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    245  0.0  0.0 S    scsi_eh_8       [scsi_eh_8]
+    246  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    247  0.0  0.0 S    scsi_eh_9       [scsi_eh_9]
+    248  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    249  0.0  0.0 S    scsi_eh_10      [scsi_eh_10]
+    250  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    251  0.0  0.0 S    scsi_eh_11      [scsi_eh_11]
+    252  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    253  0.0  0.0 S    scsi_eh_12      [scsi_eh_12]
+    254  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    255  0.0  0.0 S    scsi_eh_13      [scsi_eh_13]
+    256  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    257  0.0  0.0 S    scsi_eh_14      [scsi_eh_14]
+    258  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    259  0.0  0.0 S    scsi_eh_15      [scsi_eh_15]
+    260  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    261  0.0  0.0 S    scsi_eh_16      [scsi_eh_16]
+    262  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    263  0.0  0.0 S    scsi_eh_17      [scsi_eh_17]
+    264  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    265  0.0  0.0 S    scsi_eh_18      [scsi_eh_18]
+    266  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    267  0.0  0.0 S    scsi_eh_19      [scsi_eh_19]
+    268  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    269  0.0  0.0 S    scsi_eh_20      [scsi_eh_20]
+    270  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    271  0.0  0.0 S    scsi_eh_21      [scsi_eh_21]
+    272  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    273  0.0  0.0 S    scsi_eh_22      [scsi_eh_22]
+    274  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    275  0.0  0.0 S    scsi_eh_23      [scsi_eh_23]
+    276  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    277  0.0  0.0 S    scsi_eh_24      [scsi_eh_24]
+    278  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    279  0.0  0.0 S    scsi_eh_25      [scsi_eh_25]
+    280  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    281  0.0  0.0 S    scsi_eh_26      [scsi_eh_26]
+    282  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    283  0.0  0.0 S    scsi_eh_27      [scsi_eh_27]
+    284  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    285  0.0  0.0 S    scsi_eh_28      [scsi_eh_28]
+    286  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    287  0.0  0.0 S    scsi_eh_29      [scsi_eh_29]
+    288  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    289  0.0  0.0 S    scsi_eh_30      [scsi_eh_30]
+    290  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    291  0.0  0.0 S    scsi_eh_31      [scsi_eh_31]
+    292  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    293  0.0  0.0 S    scsi_eh_32      [scsi_eh_32]
+    294  0.0  0.0 I<   kworker/R-scsi_ [kworker/R-scsi_]
+    372  0.0  0.0 S    jbd2/sda3-8     [jbd2/sda3-8]
+    373  0.0  0.0 I<   kworker/R-ext4- [kworker/R-ext4-]
+    412  1.8  3.3 S<s  systemd-journal /lib/systemd/systemd-journald
+    445  0.6  0.0 S    irq/16-vmwgfx   [irq/16-vmwgfx]
+    446  0.0  0.0 Ssl  vmware-vmblock- vmware-vmblock-fuse /run/vmblock-fuse -o rw,subtype=vmware-vmblock,default_permissions,allow_other,dev,suid
+    447  0.0  0.0 I<   kworker/R-ttm   [kworker/R-ttm]
+    473  0.0  0.0 Ss   systemd-udevd   /lib/systemd/systemd-udevd
+    645  0.0  0.0 S    irq/57-vmw_vmci [irq/57-vmw_vmci]
+    647  0.0  0.0 S    irq/58-vmw_vmci [irq/58-vmw_vmci]
+    720  0.0  0.0 I<   kworker/R-crypt [kworker/R-crypt]
+    782  0.1  0.0 Ss   systemd-oomd    /lib/systemd/systemd-oomd
+    794  0.0  0.1 Ss   systemd-resolve /lib/systemd/systemd-resolved
+    830  0.0  0.1 Ss   VGAuthService   /usr/bin/VGAuthService
+    839  0.1  0.1 Ssl  vmtoolsd        /usr/bin/vmtoolsd
+    970  0.0  0.1 Ssl  accounts-daemon /usr/libexec/accounts-daemon
+    971  0.0  0.0 Ss   acpid           /usr/sbin/acpid
+    974  0.0  0.0 Ss   avahi-daemon    avahi-daemon: running [ros2humble.local]
+    976  0.0  0.0 Ss   cron            /usr/sbin/cron -f -P
+    978  0.0  0.0 Ss   dbus-daemon     @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+    979  0.0  0.2 Ssl  NetworkManager  /usr/sbin/NetworkManager --no-daemon
+    987  0.0  0.0 Ssl  irqbalance      /usr/sbin/irqbalance --foreground
+    989  0.0  0.1 Ss   networkd-dispat /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+    992  0.0  0.1 Ssl  polkitd         /usr/libexec/polkitd --no-debug
+    993  0.0  0.1 Ssl  power-profiles- /usr/libexec/power-profiles-daemon
+    995  0.7  0.0 Ssl  rsyslogd        /usr/sbin/rsyslogd -n -iNONE
+    999  0.0  0.4 Ssl  snapd           /snap/snapd/current/usr/lib/snapd/snapd
+   1001  0.0  0.1 Ssl  switcheroo-cont /usr/libexec/switcheroo-control
+   1006  0.0  0.0 Ss   systemd-logind  /lib/systemd/systemd-logind
+   1013  0.0  0.1 Ssl  udisksd         /usr/libexec/udisks2/udisksd
+   1016  0.0  0.0 Ss   wpa_supplicant  /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant
+   1027  0.0  0.0 S    avahi-daemon    avahi-daemon: chroot helper
+   1041  0.0  0.1 Ssl  ModemManager    /usr/sbin/ModemManager
+   1095  0.0  0.2 Ssl  unattended-upgr /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+   1097  0.0  0.1 Ss   sshd            sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+   1104  0.0  0.1 Ssl  gdm3            /usr/sbin/gdm3
+   1111  0.0  0.1 Sl   gdm-session-wor gdm-session-worker [pam/gdm-autologin]
+   1139  0.0  0.1 Ss   nmbd            /usr/sbin/nmbd --foreground --no-process-group
+   1148  0.0  0.0 Ss   kerneloops      /usr/sbin/kerneloops --test
+   1160  0.0  0.0 Ss   kerneloops      /usr/sbin/kerneloops
+   1202  0.0  0.1 Ss   systemd         /lib/systemd/systemd --user
+   1214  0.0  0.0 S    (sd-pam)        (sd-pam)
+   1283  0.0  0.1 Ss   smbd            /usr/sbin/smbd --foreground --no-process-group
+   1285  0.0  0.0 Ssl  pipewire        /usr/bin/pipewire
+   1286  0.0  0.0 Ssl  pipewire-media- /usr/bin/pipewire-media-session
+   1287  2.1  0.2 Ssl  pulseaudio      /usr/bin/pulseaudio --daemonize=no --log-target=journal
+   1288  0.0  0.0 Ssl  user-session-he /snap/snapd-desktop-integration/391/usr/bin/user-session-helper /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+   1295  0.0  0.0 SNsl rtkit-daemon    /usr/libexec/rtkit-daemon
+   1299  0.0  0.0 Sl   gnome-keyring-d /usr/bin/gnome-keyring-daemon --daemonize --login
+   1303  0.0  0.0 S    smbd-notifyd    /usr/sbin/smbd --foreground --no-process-group
+   1304  0.0  0.0 S    cleanupd        /usr/sbin/smbd --foreground --no-process-group
+   1306  0.0  0.0 Ss   dbus-daemon     /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+   1308  0.0  0.0 Ssl+ gdm-wayland-ses /usr/libexec/gdm-wayland-session env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+   1314  0.0  0.1 S    samba-bgqd      /usr/lib/x86_64-linux-gnu/samba/samba-bgqd --ready-signal-fd=45 --parent-watch-fd=11 --debuglevel=0 -F
+   1325  0.0  0.2 Sl+  gnome-session-b /usr/libexec/gnome-session-binary --session=ubuntu
+   1369  0.0  0.1 Ssl  xdg-document-po /usr/libexec/xdg-document-portal
+   1374  0.0  0.0 Ssl  xdg-permission- /usr/libexec/xdg-permission-store
+   1386  0.0  0.0 Ss   fusermount3     fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+   1419  0.0  0.0 Ssl  gnome-session-c /usr/libexec/gnome-session-ctl --monitor
+   1429  0.0  0.1 Ssl  gvfsd           /usr/libexec/gvfsd
+   1436  0.0  0.0 Sl   gvfsd-fuse      /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+   1442  0.0  0.2 Ssl  gnome-session-b /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+   1460  0.0  0.1 Sl   at-spi-bus-laun /usr/libexec/at-spi-bus-launcher --launch-immediately
+   1466 11.7  2.7 Ssl  gnome-shell     /usr/bin/gnome-shell
+   1472  0.0  0.0 S    dbus-daemon     /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+   1540  0.0  0.1 Sl   gnome-shell-cal /usr/libexec/gnome-shell-calendar-server
+   1559  0.0  0.2 Ssl  evolution-sourc /usr/libexec/evolution-source-registry
+   1560  0.0  0.1 Ssl  upowerd         /usr/libexec/upowerd
+   1572  0.0  0.3 Sl   goa-daemon      /usr/libexec/goa-daemon
+   1573  0.0  0.1 Ssl  gvfs-udisks2-vo /usr/libexec/gvfs-udisks2-volume-monitor
+   1581  0.0  0.3 Ssl  evolution-calen /usr/libexec/evolution-calendar-factory
+   1584  0.0  0.0 Ssl  gvfs-goa-volume /usr/libexec/gvfs-goa-volume-monitor
+   1597  0.0  0.2 Sl   goa-identity-se /usr/libexec/goa-identity-service
+   1603  0.0  0.0 Ssl  dconf-service   /usr/libexec/dconf-service
+   1604  0.0  0.2 Ssl  evolution-addre /usr/libexec/evolution-addressbook-factory
+   1606  0.0  0.0 Ssl  gvfs-gphoto2-vo /usr/libexec/gvfs-gphoto2-volume-monitor
+   1619  0.0  0.1 Ssl  gvfs-afc-volume /usr/libexec/gvfs-afc-volume-monitor
+   1628  0.0  0.0 Ssl  gvfs-mtp-volume /usr/libexec/gvfs-mtp-volume-monitor
+   1635  0.0  0.2 Ssl  packagekitd     /usr/libexec/packagekitd
+   1664  0.0  0.1 Sl   gvfsd-trash     /usr/libexec/gvfsd-trash --spawner :1.15 /org/gtk/gvfs/exec_spaw/0
+   1675  0.0  0.2 Sl   gjs             /usr/bin/gjs /usr/share/gnome-shell/org.gnome.Shell.Notifications
+   1677  0.0  0.1 Sl   at-spi2-registr /usr/libexec/at-spi2-registryd --use-gnome-session
+   1685  0.0  0.1 Ssl  gsd-a11y-settin /usr/libexec/gsd-a11y-settings
+   1688  0.0  0.3 Ssl  gsd-color       /usr/libexec/gsd-color
+   1691  0.0  0.2 Ssl  gsd-datetime    /usr/libexec/gsd-datetime
+   1692  0.0  0.1 Ssl  gsd-housekeepin /usr/libexec/gsd-housekeeping
+   1696  0.0  0.2 Ssl  gsd-keyboard    /usr/libexec/gsd-keyboard
+   1705  0.0  0.3 Ssl  gsd-media-keys  /usr/libexec/gsd-media-keys
+   1708  0.0  0.3 Ssl  gsd-power       /usr/libexec/gsd-power
+   1710  0.0  0.1 Ssl  gsd-print-notif /usr/libexec/gsd-print-notifications
+   1713  0.0  0.1 Ssl  gsd-rfkill      /usr/libexec/gsd-rfkill
+   1714  0.0  0.0 Ssl  gsd-screensaver /usr/libexec/gsd-screensaver-proxy
+   1715  0.0  0.1 Ssl  gsd-sharing     /usr/libexec/gsd-sharing
+   1722  0.0  0.1 Ssl  gsd-smartcard   /usr/libexec/gsd-smartcard
+   1731  0.0  0.1 Ssl  gsd-sound       /usr/libexec/gsd-sound
+   1745  0.0  0.2 Ssl  gsd-wacom       /usr/libexec/gsd-wacom
+   1759  0.0  0.4 Sl   evolution-alarm /usr/libexec/evolution-data-server/evolution-alarm-notify
+   1769  0.1  0.7 Sl   vmtoolsd        /usr/bin/vmtoolsd -n vmusr --blockFd 3 --uinputFd 4
+   1776  0.0  0.0 Sl   gsd-disk-utilit /usr/libexec/gsd-disk-utility-notify
+   1814  0.0  0.2 Sl   fcitx           fcitx
+   1827  0.0  0.2 Sl   gsd-printer     /usr/libexec/gsd-printer
+   1832  7.3  0.4 S    Xwayland        /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.7ARXZ3 -listen 4 -listen 5 -displayfd 6 -initfd 7
+   1900  0.0  0.1 Ssl  colord          /usr/libexec/colord
+   1904  0.0  0.1 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal
+   1905  0.0  0.4 SNsl tracker-miner-f /usr/libexec/tracker-miner-fs-3
+   1918  0.0  0.2 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal-gnome
+   1943  0.0  0.2 Sl   gjs             /usr/bin/gjs /usr/share/gnome-shell/org.gnome.ScreenSaver
+   1960  0.0  0.4 Ssl  gsd-xsettings   /usr/libexec/gsd-xsettings
+   1962  0.0  1.2 Sl   gjs             gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com -M 0 -D 0:0:1704:1065:1.502347469329834:27:0:70:0:0
+   1980  0.0  0.3 Ssl  xdg-desktop-por /usr/libexec/xdg-desktop-portal-gtk
+   2013  0.0  0.0 Sl   snapd-desktop-i /snap/snapd-desktop-integration/391/usr/bin/snapd-desktop-integration
+   2021  0.0  0.0 Ss   dbus-daemon     /usr/bin/dbus-daemon --syslog --fork --print-pid 5 --print-address 7 --config-file /usr/share/fcitx/dbus/daemon.conf
+   2028  0.0  0.0 SN   fcitx-dbus-watc /usr/bin/fcitx-dbus-watcher unix:abstract=/tmp/dbus-FmMMsbw3bG,guid=0ee1cd7382b2ae34ae7eab9c6b122e85 2021
+   2054  0.0  0.0 Ssl  gvfsd-metadata  /usr/libexec/gvfsd-metadata
+   2139  0.0  0.3 Sl   sogoupinyin-wat /opt/sogoupinyin/files/bin/sogoupinyin-watchdog
+   2166  0.0  0.5 Sl   sogoupinyin-ser /opt/sogoupinyin/files/bin/sogoupinyin-service
+   2222  0.0  0.3 Sl   update-notifier update-notifier
+   2817  3.8  1.2 Ssl  gnome-terminal- /usr/libexec/gnome-terminal-server
+   2882  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   3661  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   3736  0.1  0.5 Sl   python3         /usr/bin/python3 -c from ros2cli.daemon.daemonize import main; main() --name ros2-daemon --ros-domain-id 0 --rmw-implementation rmw_fastrtps_cpp
+   4002  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   4609  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   4847  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   4848  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   4853  0.0  0.0 Ss   bash            bash
+   4901  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   5275  0.1  0.2 Sl+  ros2            /usr/bin/python3 /opt/ros/humble/bin/ros2 launch arm_moveit_config move_group.launch.py
+   5276  5.2  0.5 Sl+  move_group      /opt/ros/humble/lib/moveit_ros_move_group/move_group --ros-args --params-file /tmp/launch_params_gka5_k4_ --params-file /tmp/launch_params_euh42eqb
+   5612  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   5741  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   5958  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   5959  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   5964  0.0  0.0 Ss   bash            bash
+   6012  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   6035  0.0  0.3 Sl+  ros2            /usr/bin/python3 /opt/ros/humble/bin/ros2 launch arm_package gazebo_workcell.launch.py
+   6036 68.3  2.2 RLl+ gzserver        gzserver /home/ubuntu2204/Desktop/arm_ws/install/arm_package/share/arm_package/worlds/hrc_workcell.world                 -slibgazebo_ros_init.so -slibgazebo_ros_factory.so -slibgazebo_ros_force_system.so
+   6038 33.7  1.1 RLl+ gzclient        gzclient --gui-client-plugin=libgazebo_ros_eol_gui.so
+   6040  4.1  0.3 Sl+  robot_state_pub /opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args --params-file /tmp/launch_params_6n2co57_
+   6460  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   7488  0.0  0.0 I<   kworker/1:0H-kb [kworker/1:0H-kblockd]
+   7580  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   7583  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   7588  0.0  0.0 Ss+  bash            bash
+   7635  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   7775  0.0  0.0 Ss   uuidd           /usr/sbin/uuidd --socket-activation
+   7816  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   7817  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   7822  0.0  0.0 Ss+  bash            bash
+   7870  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   7924  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   7925  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   7930  0.0  0.0 Ss   bash            bash
+   7979  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   8083  0.0  0.1 S+   ros2            /usr/bin/python3 /opt/ros/humble/bin/ros2 run tf2_ros static_transform_publisher -1.22649456 -1.13214883 2.46914645 -0.82537685 0 -2.35619449 world fixed_camera_optical_frame
+   8084  0.1  0.3 Sl+  static_transfor /opt/ros/humble/lib/tf2_ros/static_transform_publisher -1.22649456 -1.13214883 2.46914645 -0.82537685 0 -2.35619449 world fixed_camera_optical_frame
+   8148  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   8324  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   8536  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   8825  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   8952  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   8953  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   8958  0.0  0.0 Ss   bash            bash
+   9006  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   9257  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   9258  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   9263  0.0  0.0 Ss+  bash            bash
+   9312  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   9492  0.0  0.5 Sl+  python3         python3 -
+   9585  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   9715  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   9883  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+   9950  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+   9951  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+   9956  0.0  0.0 Ss   bash            bash
+  10005  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  10114  0.2  0.4 Sl+  python3         python3 -
+  10228  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  10486  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+  10487  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+  10492  0.0  0.0 Ss   bash            bash
+  10539  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  10741  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+  10742  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+  10747  0.0  0.0 Ss   bash            bash
+  10795  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  10842  1.2  0.5 Sl+  python3         python3 src/arm_package/scripts/worktable_marker_publisher.py --ros-args -p use_sim_time:=true
+  10853  0.0  0.1 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+  10854  0.0  0.3 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+  10859  0.0  0.0 Ss   bash            bash
+  10907  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  10931  1.2  0.5 Sl+  python3         python3 src/arm_package/scripts/fixed_camera_marker_publisher.py --ros-args -p use_sim_time:=true
+  11008  0.0  0.0 S+   bash            bash /home/ubuntu2204/Desktop/open_workcell_rviz.sh
+  11034 32.5  2.2 Rl+  rviz2           rviz2 -d /home/ubuntu2204/Desktop/arm_ws/workcell_view.rviz
+  11127  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  11516  0.0  0.0 I<   kworker/0:2H-kb [kworker/0:2H-kblockd]
+  11875  0.0  0.0 I    kworker/u258:2- [kworker/u258:2-events_power_efficient]
+  12707  0.0  0.0 I    kworker/4:0-mm_ [kworker/4:0-mm_percpu_wq]
+  12708  0.0  0.0 I<   kworker/2:1H-kb [kworker/2:1H-kblockd]
+  12716  0.0  0.0 I    kworker/1:0-mm_ [kworker/1:0-mm_percpu_wq]
+  13608  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  13983  0.0  0.0 I<   kworker/4:0H    [kworker/4:0H]
+  14118  0.0  0.0 I    kworker/u260:3- [kworker/u260:3-events_unbound]
+  14481  0.0  0.0 I    kworker/u261:3- [kworker/u261:3-events_power_efficient]
+  14657  0.0  0.0 I<   kworker/5:0H-kb [kworker/5:0H-kblockd]
+  14663  0.0  0.0 I<   kworker/1:2H-kb [kworker/1:2H-kblockd]
+  14703  0.0  0.2 Ss   cupsd           /usr/sbin/cupsd -l
+  14706  0.0  0.1 Ssl  cups-browsed    /usr/sbin/cups-browsed
+  17439  0.0  0.0 I    kworker/u261:1- [kworker/u261:1-flush-8:0]
+  18089 17.2  2.3 Sl   python3         python3 src/arm_package/scripts/rgbd_human_3d_stage4_fixed.py
+  18328  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  18401  0.0  0.0 I    kworker/u256:2- [kworker/u256:2-ext4-rsv-conversion]
+  18517  0.0  0.0 I    kworker/u258:3- [kworker/u258:3-flush-8:0]
+  18627  0.0  0.0 I    kworker/u259:2- [kworker/u259:2-events_unbound]
+  19165  0.0  0.0 I    kworker/u261:2- [kworker/u261:2-events_power_efficient]
+  19372  0.0  0.0 I    kworker/4:1-cgr [kworker/4:1-cgroup_free]
+  19684  0.0  0.0 I    kworker/2:0-mm_ [kworker/2:0-mm_percpu_wq]
+  21697  0.0  0.0 I    kworker/5:1-mm_ [kworker/5:1-mm_percpu_wq]
+  21700  0.0  0.0 I<   kworker/0:1H-kb [kworker/0:1H-kblockd]
+  21711  0.0  0.0 I    kworker/3:0-mm_ [kworker/3:0-mm_percpu_wq]
+  21918  0.0  0.0 I    kworker/0:0-eve [kworker/0:0-events]
+  22108  0.0  0.0 I    kworker/u257:1- [kworker/u257:1-events_power_efficient]
+  22110  0.0  0.0 I    kworker/u260:1- [kworker/u260:1-events_power_efficient]
+  22125  0.0  0.0 I    kworker/u259:1- [kworker/u259:1-events_unbound]
+  22127  0.0  0.0 I    kworker/5:2-rcu [kworker/5:2-rcu_par_gp]
+  22145  0.0  0.0 I<   kworker/4:1H-kb [kworker/4:1H-kblockd]
+  22448  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  22461  0.0  0.0 I    kworker/3:1-cgr [kworker/3:1-cgroup_free]
+  22469  0.0  0.0 I    kworker/u262:0- [kworker/u262:0-events_unbound]
+  22776  0.0  0.0 I    kworker/u257:0- [kworker/u257:0-flush-8:0]
+  22888  0.0  0.0 I    kworker/u256:1- [kworker/u256:1-ext4-rsv-conversion]
+  23144  0.0  0.0 I<   kworker/u264:9- [kworker/u264:9-ttm]
+  23239  0.0  0.0 I<   kworker/u264:10 [kworker/u264:10-ttm]
+  23247  0.0  0.0 I<   kworker/u267:15 [kworker/u267:15-ttm]
+  23362  0.0  0.0 I    kworker/1:1-cgr [kworker/1:1-cgroup_free]
+  23444  0.0  0.0 I<   kworker/u267:2- [kworker/u267:2-ttm]
+  23556  0.0  0.0 I<   kworker/u266:1- [kworker/u266:1-ttm]
+  23609  0.0  0.0 I    kworker/2:1     [kworker/2:1]
+  23612  0.0  0.0 I    kworker/u257:3- [kworker/u257:3-events_unbound]
+  23613  0.0  0.0 I    kworker/0:1-cgr [kworker/0:1-cgroup_free]
+  23617  0.0  0.0 I<   kworker/u264:2- [kworker/u264:2-ttm]
+  23632  0.0  0.0 I    kworker/u260:0- [kworker/u260:0-events_power_efficient]
+  23645  141  7.3 Sl   python3         python3 src/arm_package/scripts/yolo_person_seg_node.py --ros-args -p use_sim_time:=true
+  23688  0.0  0.0 I    kworker/u258:0- [kworker/u258:0-events_power_efficient]
+  23742  0.0  0.0 I<   kworker/u267:1- [kworker/u267:1-ttm]
+  23757  0.0  0.0 I<   kworker/u269:1- [kworker/u269:1-ttm]
+  23820  0.0  0.0 I<   kworker/u265:2- [kworker/u265:2-ttm]
+  23821  0.0  0.0 I    kworker/u262:2- [kworker/u262:2-events_unbound]
+  23829  0.0  0.0 I<   kworker/u266:3- [kworker/u266:3-ttm]
+  23857  0.0  0.0 I<   kworker/u267:0- [kworker/u267:0-ttm]
+  23875  0.0  0.0 I<   kworker/u269:5- [kworker/u269:5-ttm]
+  23878  0.0  0.0 I<   kworker/u269:8- [kworker/u269:8-ttm]
+  23881  0.0  0.3 S    gnome-terminal  /usr/bin/python3 /usr/bin/gnome-terminal --wait
+  23882  0.0  0.4 Sl   gnome-terminal. /usr/bin/gnome-terminal.real --wait
+  23887  0.0  0.0 Ss   bash            bash
+  23935  0.0  0.0 Ssl  vmhgfs-fuse     vmhgfs-fuse .host:/ /mnt/hgfs -o rw,allow_other,dev,suid
+  23950  0.0  0.0 I<   kworker/u268:7- [kworker/u268:7-ttm]
+  23952  0.0  0.0 I<   kworker/u268:9- [kworker/u268:9-ttm]
+  23954  0.0  0.0 I<   kworker/u268:11 [kworker/u268:11-ttm]
+  23964  0.0  0.0 I<   kworker/u265:5- [kworker/u265:5-ttm]
+  23980  0.0  0.0 I<   kworker/3:2H-kb [kworker/3:2H-kblockd]
+  23983  0.0  0.0 I<   kworker/u266:4- [kworker/u266:4-ttm]
+  23986  0.0  0.0 I<   kworker/u268:1- [kworker/u268:1-ttm]
+  23991  0.0  0.0 I<   kworker/u265:0- [kworker/u265:0-ttm]
+  23995  0.0  0.0 I    kworker/u262:1- [kworker/u262:1-events_power_efficient]
+  23997  0.0  0.0 I<   kworker/u269:0- [kworker/u269:0-ttm]
+  23998  0.0  0.0 I<   kworker/u269:2- [kworker/u269:2-ttm]
+  23999  0.0  0.0 I<   kworker/u269:3  [kworker/u269:3]
+  24000  0.0  0.0 I    kworker/u260:2- [kworker/u260:2-events_unbound]
+  24004  0.0  0.0 I<   kworker/u267:3- [kworker/u267:3-ttm]
+  24010  0.0  0.0 I<   kworker/u266:0- [kworker/u266:0-ttm]
+  24015  0.0  0.0 I    kworker/4:2     [kworker/4:2]
+  24020  0.0  0.0 I<   kworker/u264:0- [kworker/u264:0-ttm]
+  24021  0.0  0.0 I<   kworker/u264:1- [kworker/u264:1-ttm]
+  24022  0.0  0.0 I<   kworker/u264:3  [kworker/u264:3]
+  24024  0.0  0.0 I<   kworker/u268:0  [kworker/u268:0]
+  24039 13.8  1.4 Sl+  python3         python3 /tmp/stage4_baseline_a_pilot.py
+  24062  0.0  0.0 I<   kworker/u266:2  [kworker/u266:2]
+  24074  0.0  0.0 I    kworker/u259:0- [kworker/u259:0-events_unbound]
+  24076  0.0  0.0 R+   ps              ps -eo pid,pcpu,pmem,stat,comm,args

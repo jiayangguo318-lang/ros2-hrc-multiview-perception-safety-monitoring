@@ -1,0 +1,24 @@
+[INFO] [1796373224.119746732] [stage4_abc_fusion]: ABC Fusion initialized | Method=A | Slop=100 ms | Voxel=0.030 m
+[INFO] [1796373231.775672255] [stage4_abc_fusion]: Method=A | Frames=10 | Fixed=8090 | Wrist=N/A | Output=8090 | Skew=N/A | Processing=1.29 ms
+[INFO] [1796373234.381469622] [stage4_abc_fusion]: Method=A | Frames=20 | Fixed=9478 | Wrist=N/A | Output=9478 | Skew=N/A | Processing=1.49 ms
+[INFO] [1796373236.968678284] [stage4_abc_fusion]: Method=A | Frames=30 | Fixed=8764 | Wrist=N/A | Output=8764 | Skew=N/A | Processing=2.55 ms
+[INFO] [1796373239.444388279] [stage4_abc_fusion]: Method=A | Frames=40 | Fixed=7584 | Wrist=N/A | Output=7584 | Skew=N/A | Processing=1.02 ms
+[INFO] [1796373241.982999236] [stage4_abc_fusion]: Method=A | Frames=50 | Fixed=6814 | Wrist=N/A | Output=6814 | Skew=N/A | Processing=0.91 ms
+[INFO] [1796373247.091428593] [stage4_abc_fusion]: Method=A | Frames=60 | Fixed=1708 | Wrist=N/A | Output=1708 | Skew=N/A | Processing=0.86 ms
+[INFO] [1796373249.533528033] [stage4_abc_fusion]: Method=A | Frames=70 | Fixed=10090 | Wrist=N/A | Output=10090 | Skew=N/A | Processing=1.67 ms
+[INFO] [1796373251.995853469] [stage4_abc_fusion]: Method=A | Frames=80 | Fixed=9866 | Wrist=N/A | Output=9866 | Skew=N/A | Processing=1.26 ms
+[INFO] [1796373254.282345128] [stage4_abc_fusion]: Method=A | Frames=90 | Fixed=9906 | Wrist=N/A | Output=9906 | Skew=N/A | Processing=1.42 ms
+[INFO] [1796373256.950682469] [stage4_abc_fusion]: Method=A | Frames=100 | Fixed=6482 | Wrist=N/A | Output=6482 | Skew=N/A | Processing=1.27 ms
+[INFO] [1796373259.356983622] [stage4_abc_fusion]: Method=A | Frames=110 | Fixed=6114 | Wrist=N/A | Output=6114 | Skew=N/A | Processing=1.18 ms
+[INFO] [1796373265.204663739] [stage4_abc_fusion]: Method=A | Frames=120 | Fixed=6176 | Wrist=N/A | Output=6176 | Skew=N/A | Processing=1.53 ms
+[INFO] [1796373267.651018635] [stage4_abc_fusion]: Method=A | Frames=130 | Fixed=7438 | Wrist=N/A | Output=7438 | Skew=N/A | Processing=1.28 ms
+[INFO] [1796373270.209191472] [stage4_abc_fusion]: Method=A | Frames=140 | Fixed=9834 | Wrist=N/A | Output=9834 | Skew=N/A | Processing=1.78 ms
+[INFO] [1796373272.593873722] [stage4_abc_fusion]: Method=A | Frames=150 | Fixed=9014 | Wrist=N/A | Output=9014 | Skew=N/A | Processing=1.16 ms
+[INFO] [1796373275.620685476] [stage4_abc_fusion]: Method=A | Frames=160 | Fixed=7568 | Wrist=N/A | Output=7568 | Skew=N/A | Processing=2.39 ms
+[INFO] [1796373280.775152926] [stage4_abc_fusion]: Method=A | Frames=170 | Fixed=1604 | Wrist=N/A | Output=1604 | Skew=N/A | Processing=0.63 ms
+[INFO] [1796373283.423419553] [stage4_abc_fusion]: Method=A | Frames=180 | Fixed=9704 | Wrist=N/A | Output=9704 | Skew=N/A | Processing=1.11 ms
+[INFO] [1796373285.832735815] [stage4_abc_fusion]: Method=A | Frames=190 | Fixed=8504 | Wrist=N/A | Output=8504 | Skew=N/A | Processing=0.98 ms
+[INFO] [1796373288.199249623] [stage4_abc_fusion]: Method=A | Frames=200 | Fixed=9274 | Wrist=N/A | Output=9274 | Skew=N/A | Processing=1.31 ms
+[INFO] [1796373290.817375107] [stage4_abc_fusion]: Method=A | Frames=210 | Fixed=6724 | Wrist=N/A | Output=6724 | Skew=N/A | Processing=1.14 ms
+[INFO] [1796373293.973737035] [stage4_abc_fusion]: Method=A | Frames=220 | Fixed=6122 | Wrist=N/A | Output=6122 | Skew=N/A | Processing=0.86 ms
+[INFO] [1796373299.200788549] [stage4_abc_fusion]: Method=A | Frames=230 | Fixed=6110 | Wrist=N/A | Output=6110 | Skew=N/A | Processing=0.88 ms

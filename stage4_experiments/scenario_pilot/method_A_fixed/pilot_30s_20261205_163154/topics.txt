@@ -1,0 +1,17 @@
+/clock
+/tf
+/fixed_cam/camera/image_raw
+/fixed_cam/camera/depth/image_raw
+/yolo/person_mask
+/yolo/person_detections
+/human/fixed/quality
+/human/visible_body_cloud_world
+/gazebo/model_states
+/tf_static
+/fixed_cam/camera/points
+/yolo/person_rgb
+/human/visible_body_cloud_camera
+/human/visible_body_median_world
+/gazebo/link_states
+/fixed_cam/camera/camera_info
+/fixed_cam/camera/depth/camera_info

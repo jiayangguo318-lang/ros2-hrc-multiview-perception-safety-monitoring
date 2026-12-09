@@ -1,0 +1,33 @@
+STAGE 4 BASELINE A PILOT
+Method: Fixed camera single view
+Duration: 30.33 seconds
+
+===== QUALITY =====
+Messages: 39
+Rate: 1.286 Hz
+Age P50/P95/MAX: 314.0/1176.4/1981.0 ms
+Max arrival gap: 1.893 s
+
+===== DETECTION =====
+Messages: 39
+Rate: 1.286 Hz
+Age P50/P95/MAX: 314.0/1176.4/1981.0 ms
+Max arrival gap: 1.887 s
+
+===== CAMERA_CLOUD =====
+Messages: 26
+Rate: 0.857 Hz
+Age P50/P95/MAX: 290.0/727.8/906.0 ms
+Max arrival gap: 7.196 s
+
+===== WORLD_CLOUD =====
+Messages: 26
+Rate: 0.857 Hz
+Age P50/P95/MAX: 290.0/727.8/1006.0 ms
+Max arrival gap: 7.197 s
+
+===== MEDIAN =====
+Messages: 26
+Rate: 0.857 Hz
+Age P50/P95/MAX: 290.0/727.8/906.0 ms
+Max arrival gap: 7.199 s
