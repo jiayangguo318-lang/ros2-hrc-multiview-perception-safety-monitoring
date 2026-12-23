@@ -76,11 +76,12 @@ def output_rate_chart():
     ax.set_title("Primary Human Point-Cloud Output Throughput")
     ax.set_axisbelow(True)
     ax.grid(axis="y", alpha=0.25)
+    ax.margins(y=0.15)
 
-    for bar, value in zip(bars, means):
+    for bar, value, sd in zip(bars, means, deviations):
         ax.annotate(
             f"{value:.3f} Hz",
-            (bar.get_x() + bar.get_width() / 2, bar.get_height()),
+            (bar.get_x() + bar.get_width() / 2, value + sd),
             xytext=(0, 8),
             textcoords="offset points",
             ha="center"
@@ -136,10 +137,10 @@ def latency_chart():
             label=label
         )
 
-        for bar, value in zip(bars, means):
+        for bar, value, sd in zip(bars, means, deviations):
             ax.annotate(
                 f"{value:.1f}",
-                (bar.get_x() + bar.get_width() / 2, bar.get_height()),
+                (bar.get_x() + bar.get_width() / 2, value + sd),
                 xytext=(0, 6),
                 textcoords="offset points",
                 ha="center",
@@ -153,6 +154,7 @@ def latency_chart():
     ax.legend()
     ax.set_axisbelow(True)
     ax.grid(axis="y", alpha=0.25)
+    ax.margins(y=0.15)
 
     fig.text(
         0.5, 0.01,
@@ -192,11 +194,12 @@ def camera_quality_chart(field, filename, title, ylabel, multiplier=1):
     ax.set_title(title)
     ax.set_axisbelow(True)
     ax.grid(axis="y", alpha=0.25)
+    ax.margins(y=0.15)
 
-    for bar, value in zip(bars, means):
+    for bar, value, sd in zip(bars, means, deviations):
         ax.annotate(
             f"{value:.2f}",
-            (bar.get_x() + bar.get_width() / 2, bar.get_height()),
+            (bar.get_x() + bar.get_width() / 2, value + sd),
             xytext=(0, 7),
             textcoords="offset points",
             ha="center"
